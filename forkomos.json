@@ -1,0 +1,10 @@
+{
+  "device": "mobile",
+  "genres": ["arcade", "action"],
+  "orientation": "landscape",
+  "multiplayer": false,
+  "summary": "First release: run, double jump and dash through a pastel fairy-tale meadow",
+  "description": "A cute endless runner in a pastel fairy-tale meadow. Jump over thorns, dash-slide under logs, stomp beetles and bees, and collect sunflower seeds to go as far as you can. All graphics, fonts and sounds are made in code.",
+  "serveDir": "/game",
+  "requestedAt": "2026-12-11T13:47:50Z"
+}

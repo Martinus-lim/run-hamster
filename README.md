@@ -4,5 +4,5 @@
 
 - 조작 (PC): 스페이스 · ↑ · 왼쪽 클릭 = 점프 (공중에서 한 번 더) / ↓ · Shift · 오른쪽 클릭 = 대시 (꾹 누르면 슬라이딩) / P · ESC = 일시정지 / M = 소리 켜고 끄기
 - 조작 (모바일): 화면 왼쪽 터치 = 점프, 오른쪽 터치 = 대시
-- 외부 파일 0개: 그래픽·글꼴·이펙트·사운드 모두 코드로 생성 (index.html 한 파일)
-- 플레이: https://martinus-lim.github.io/run-hamster/
+- 외부 파일 0개: 그래픽·글꼴·이펙트·사운드 모두 코드로 생성 (game/index.html 한 파일)
+- 플레이: https://martinus-lim.github.io/run-hamster/game/
